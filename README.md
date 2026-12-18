@@ -63,6 +63,23 @@ Run the standalone example from the repository root:
 PYTHONPATH=src python examples/starlink_demo.py
 ```
 
+## UMM demo scenarios
+
+The four `DEMO 01–04` documents in the separate UMM archive describe these scenarios using pseudocode and interface placeholders. The following runnable Python examples adapt those ideas to the Core and adapter API in this repository; they are illustrative, not production models:
+
+- `demo_01_end_to_end.py`: market, compute, logistics, and bounded demand strategy.
+- `demo_02_multi_step_dynamics.py`: six simulation steps with resource, utility, and price output.
+- `demo_03_strategy.py`: bounded strategy-driven adaptation of compute and logistics demand.
+- `demo_04_cross_market.py`: logistics capacity limits the effective compute capacity.
+
+Run all four from the repository root:
+
+```bash
+for demo in examples/demo_0{1,2,3,4}_*.py; do
+  PYTHONPATH=src python "$demo"
+done
+```
+
 Run tests using only the Python standard library:
 
 ```bash
